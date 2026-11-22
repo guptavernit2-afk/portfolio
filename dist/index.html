@@ -12,6 +12,20 @@
   <script src="./script.js" defer></script>
 </head>
 <body>
+  <div class="wordmark-intro" aria-hidden="true" hidden>
+    <div class="wordmark-intro-lockup">
+      <div class="wordmark-intro-name">
+        <span>Vernit Gupta <span class="wordmark-intro-spark">✳</span></span>
+        <span class="wordmark-intro-fill">Vernit Gupta <span class="wordmark-intro-spark">✳</span></span>
+      </div>
+      <span class="wordmark-intro-progress"></span>
+    </div>
+  </div>
+  <script>
+    if (!location.hash && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      document.querySelector('.wordmark-intro').hidden = false;
+    }
+  </script>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="header site-header wrap">
     <div class="brand-lockup"><a class="wordmark" href="#" aria-label="Vernit Gupta, back to top"><span class="wordmark-name">Vernit <span>Gupta</span></span><span class="wordmark-spark" aria-hidden="true">✳</span></a><span class="brand-note">CODE, CURIOSITY & A LITTLE PLAY</span></div>
