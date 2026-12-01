@@ -19,6 +19,8 @@ Name, Bangalore location, CS background, social links, and featured projects wer
 - https://github.com/parasmani-dev/hackoween (team contribution, engine API/run control)
 - https://github.com/guptavernit2-afk/Avertiq_ (ongoing research and application work)
 
+The Devkit Lab and AgentVerse Studio cards follow their public READMEs. Their previews use the repositories’ own screenshots of the [configuration inspector](https://github.com/guptavernit2-afk/devkit_lab/blob/main/docs/images/setup-ui.png) and [hosted builder](https://github.com/guptavernit2-afk/AgentVerse-Studio-Public#readme).
+
 MediWatch uses the actual screenshot from its repository's `docs/images/overview.png` (fictional demo records). CatchUp and Rover Fetch use labelled HTML/SVG editorial illustrations. Avertiq uses a generated 3D concept illustration of a chemical tanker, geographic context, and revision records; it is not an application screenshot or simulation output. Its prompt and asset provenance are in `docs/avertiq-illustration.md`. SurakshaMitra is intentionally omitted pending a later content decision.
 
 About uses Vernit's GitHub profile photo in a circular frame and a biography grounded in the GitHub profile. The photo is stored locally, with its framing controlled in CSS. Contact includes email, LinkedIn, and GitHub links verified against the profile's public Connect section on 15 November 2026. The email opens the visitor's mail app; the copy control appears when the Clipboard API is available and reports failures without removing the address. No message is submitted by the portfolio itself.

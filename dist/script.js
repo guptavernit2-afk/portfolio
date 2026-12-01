@@ -41,6 +41,38 @@ const projects = {
     evidence: [{label: 'Engine API · PR #7', url: 'https://github.com/parasmani-dev/hackoween/pull/7'}, {label: 'Decision limits · PR #13', url: 'https://github.com/parasmani-dev/hackoween/pull/13'}, {label: 'Recovery & capture · PR #18', url: 'https://github.com/parasmani-dev/hackoween/pull/18'}],
     note: 'Team-built simulation based on an upstream foundation. Simulator, agent, interface, and recording work were shared across teammates; the contributions above describe my engine and integration work. The card is an illustration, not a simulation capture.'
   },
+  devkit: {
+    number: '05', category: 'DEVELOPER TOOLS', name: 'Devkit Lab',
+    lead: 'Find the setting that will break the next deploy.',
+    description: 'Compare a project’s environment template with its base settings and deployment overrides. The inspector highlights the declaration that needs attention. The same engine runs in a terminal or on a pull request.',
+    stack: 'JavaScript · Node.js · GitHub Actions',
+    role: 'Personal project · CLI and browser inspector',
+    features: [
+      'Made browser findings selectable so a developer can jump from a reported issue to the relevant line.',
+      'Added policy generation and source scanning to catch settings used by JavaScript or TypeScript but missing from the template.',
+      'Packaged the CLI as a GitHub Action. On AgentVerse, it caught a worker setting missing from the example configuration.'
+    ],
+    live: 'https://devkit-lab-beta.vercel.app/',
+    repo: 'https://github.com/guptavernit2-afk/devkit_lab',
+    evidence: [{ label: 'Worker configuration check', url: 'https://github.com/guptavernit2-afk/AgentVerse-Studio-Public/pull/1' }],
+    note: 'Browser checks run on your device. Reports show key names and source locations while omitting setting values.'
+  },
+  agentverse: {
+    number: '06', category: 'AI & DEVELOPER TOOLS', name: 'AgentVerse Studio',
+    lead: 'Approve a plan. Try the change. Read the diff.',
+    description: 'Give the hosted builder a public repository and a small web change. After you approve its plan, it edits a disposable copy and checks the result in Chromium. A passing build gives you a preview and a downloadable Git patch.',
+    stack: 'TypeScript · Node.js · Git · Chromium',
+    role: 'Maintainer · Public release and examples',
+    features: [
+      'Published the hosted builder with a review step for the proposed file change and its browser checks.',
+      'Included a playable geography flashcard alongside the exact patch that created it.',
+      'Documented the local workbench for running and verifying form apps on a developer’s machine.'
+    ],
+    live: 'https://agentverse-studio-demo.vercel.app/',
+    repo: 'https://github.com/guptavernit2-afk/AgentVerse-Studio-Public',
+    evidence: [{ label: 'Try the flashcard', url: 'https://agentverse-studio-demo.vercel.app/flashcard.html' }],
+    note: 'Each hosted build targets one file in a small standalone web project. You review and apply the downloaded patch.'
+  },
   avertiq: {
     number: 'WIP', category: 'CURRENTLY BUILDING', name: 'Avertiq',
     lead: 'A more traceable picture of complex incidents.',
