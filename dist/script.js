@@ -267,17 +267,23 @@ if (copyEmailButton && contactEmail && copyStatus && navigator.clipboard?.writeT
     enabled = false;
     stack.classList.remove('stack-enabled', 'stack-measuring');
     stack.style.removeProperty('--stack-card-height');
+    stack.style.removeProperty('--stack-step');
+    stack.style.removeProperty('--stack-runway');
     cards.forEach(card => card.style.removeProperty('--stack-scale'));
     if (reduceMotion.matches) return;
     headerClearance = Math.ceil((header?.getBoundingClientRect().bottom || 80) + (desktop.matches ? 16 : 12));
-    stickyTop = headerClearance;
-    stepGap = parseFloat(getComputedStyle(stack).getPropertyValue('--stack-step')) || 32;
+    const preferredStepGap = parseFloat(getComputedStyle(stack).getPropertyValue('--stack-preferred-step')) || 32;
+    const layers = Math.max(cards.length - 1, 1);
+    const bottomClearance = desktop.matches ? 16 : 12;
+    const minimumStepGap = desktop.matches ? 8 : 6;
     cardHeight = Math.ceil(Math.max(...cards.map(card => card.getBoundingClientRect().height)));
-    const availableTop = innerHeight - cardHeight - (cards.length - 1) * stepGap - (desktop.matches ? 24 : 16);
-    if (desktop.matches && availableTop < stickyTop) return;
-    // Tall phone cards scroll through before pinning, so their actions stay reachable.
-    // A negative top is intentional on short screens or with enlarged text.
-    if (!desktop.matches) stickyTop = Math.min(stickyTop, availableTop);
+    const availableStepGap = (innerHeight - cardHeight - headerClearance - bottomClearance) / layers;
+    stepGap = Math.min(preferredStepGap, Math.max(minimumStepGap, availableStepGap));
+    // Tight viewports use smaller tabs so all six cards can still join the stack.
+    // Exceptionally tall cards begin above the viewport so their lower actions remain reachable.
+    stickyTop = Math.min(headerClearance, innerHeight - cardHeight - layers * stepGap - bottomClearance);
+    stack.style.setProperty('--stack-step', `${stepGap}px`);
+    stack.style.setProperty('--stack-runway', `${stepGap * layers}px`);
     stack.style.setProperty('--stack-top', `${stickyTop}px`);
     stack.style.setProperty('--stack-card-height', `${cardHeight}px`);
     stack.classList.add('stack-enabled', 'stack-measuring');
