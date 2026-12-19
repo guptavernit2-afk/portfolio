@@ -1,17 +1,14 @@
 const projects = {
   catchup: {
-    number: '01', category: 'AI & PRODUCTIVITY', name: 'CatchUp',
-    lead: 'Less catching up. More moving forward.',
+    category: 'AI & productivity', name: 'CatchUp',
     description: 'A browser workspace that turns long conversations into source-linked briefings, decisions, tasks, and unanswered questions. Each finding keeps its context, so you can go back to what was actually said.',
     stack: 'JavaScript · WebLLM · WebGPU · IndexedDB',
     role: 'Personal project · Product development',
     features: ['Built the browser workspace and source-linked task, decision, and question views.', 'Integrated on-device AI and cloud-provider modes with source validation and a labelled rules fallback.', 'Implemented local report storage, progress tracking, and Markdown export.'],
-    live: 'https://catchup-workspace.vercel.app/', repo: 'https://github.com/guptavernit2-afk/CatchUp',
-    note: 'The portfolio illustration is a stylized preview. Visit the live app to explore the actual workspace.'
+    live: 'https://catchup-workspace.vercel.app/', repo: 'https://github.com/guptavernit2-afk/CatchUp'
   },
   descent: {
-    number: '02', category: 'INTERACTIVE LEARNING', name: 'DescentLab',
-    lead: 'See every step. Understand every optimizer.',
+    category: 'Interactive learning', name: 'DescentLab',
     description: 'A browser-based educational platform for understanding gradient-based optimization. Evolved from my first-year simulator into an interactive laboratory with guided lessons, model fitting, and repeatable experiments.',
     stack: 'React · TypeScript · Canvas 2D · Vite · Vitest',
     role: 'Personal project · Numerical engine & learning experience',
@@ -19,11 +16,10 @@ const projects = {
     live: 'https://descent-lab.vercel.app/',
     repo: 'https://github.com/guptavernit2-afk/descent-lab',
     evidence: [{label: 'Architecture & engine', url: 'https://github.com/guptavernit2-afk/descent-lab/blob/main/docs/architecture.md'}, {label: 'From first-year project to platform', url: 'https://github.com/guptavernit2-afk/descent-lab/blob/main/docs/project-notes.md'}],
-    note: 'The card shows the actual application. These are educational two-parameter experiments, not neural-network training benchmarks or a universal ranking of optimizers.'
+    note: 'The experiments use two-parameter models for teaching.'
   },
   mediwatch: {
-    number: '03', category: 'BACKEND & DATA', name: 'MediWatch',
-    lead: 'Every signal. A clearer picture.',
+    category: 'Backend & data', name: 'MediWatch',
     description: 'An educational patient-monitoring workspace that brings vital trends, persistent history, and reviewable alerts into one readable interface. Built around a FastAPI backend and SQLite storage.',
     stack: 'Python · FastAPI · SQLite · JavaScript', role: 'Personal project · Backend & application development',
     features: ['Rebuilt an early in-memory dashboard around stored patient histories, readings, notes, and alert acknowledgements.', 'Added typed validation and explicit, on-demand summaries with a rules-based fallback.', 'Implemented checked SQLite backups and safe restore tools, supported by regression tests and CI.'],
@@ -32,18 +28,16 @@ const projects = {
     note: 'Educational demonstration with fictional records, not a medical device. The hosted demo uses ephemeral storage; persistence across redeployments is not guaranteed.'
   },
   rover: {
-    number: '04', category: 'TEAM PROJECT', name: 'Rover Fetch',
-    lead: 'Reliable control behind a rover simulation.',
+    category: 'Robotics & simulation', name: 'Rover Fetch',
     description: 'A team hackathon project, hosted in the hackoween repository, that connects a rover simulator with an agent and run controls. My work focused on the engine boundary: how actions run, fail, recover, and finish.',
     stack: 'Python · HTTP APIs · Webots integration', role: 'Team contributor · Engine API & run control',
     features: ['Implemented the local HTTP engine API with validated actions, response allowlists, and serialized execution.', 'Added the run lifecycle, collision retry accounting, reset behavior, and private delivery evaluation.', 'Contributed explicit decision limits and fixes to recovery, assessed starts, and opt-in POV capture ownership.'],
     repo: 'https://github.com/parasmani-dev/hackoween',
     evidence: [{label: 'Engine API · PR #7', url: 'https://github.com/parasmani-dev/hackoween/pull/7'}, {label: 'Decision limits · PR #13', url: 'https://github.com/parasmani-dev/hackoween/pull/13'}, {label: 'Recovery & capture · PR #18', url: 'https://github.com/parasmani-dev/hackoween/pull/18'}],
-    note: 'Team-built simulation based on an upstream foundation. Simulator, agent, interface, and recording work were shared across teammates; the contributions above describe my engine and integration work. The card is an illustration, not a simulation capture.'
+    note: 'We built on an upstream simulator and shared the simulation, agent, interface, and recording work across the team.'
   },
   devkit: {
-    number: '05', category: 'DEVELOPER TOOLS', name: 'Devkit Lab',
-    lead: 'Find the setting that will break the next deploy.',
+    category: 'Developer tools', name: 'Devkit Lab',
     description: 'Compare a project’s environment template with its base settings and deployment overrides. The inspector highlights the declaration that needs attention. The same engine runs in a terminal or on a pull request.',
     stack: 'JavaScript · Node.js · GitHub Actions',
     role: 'Personal project · CLI and browser inspector',
@@ -58,8 +52,7 @@ const projects = {
     note: 'Browser checks run on your device. Reports show key names and source locations while omitting setting values.'
   },
   agentverse: {
-    number: '06', category: 'AI & DEVELOPER TOOLS', name: 'AgentVerse Studio',
-    lead: 'Approve a plan. Try the change. Read the diff.',
+    category: 'AI & developer tools', name: 'AgentVerse Studio',
     description: 'Give the hosted builder a public repository and a small web change. After you approve its plan, it edits a disposable copy and checks the result in Chromium. A passing build gives you a preview and a downloadable Git patch.',
     stack: 'TypeScript · Node.js · Git · Chromium',
     role: 'Maintainer · Public release and examples',
@@ -74,8 +67,7 @@ const projects = {
     note: 'Each hosted build targets one file in a small standalone web project. You review and apply the downloaded patch.'
   },
   avertiq: {
-    number: 'WIP', category: 'CURRENTLY BUILDING', name: 'Avertiq',
-    lead: 'A more traceable picture of complex incidents.',
+    category: 'In progress', name: 'Avertiq',
     description: 'An ongoing chemical-transport training workspace with geographic context and explicit evidence labels. Application development and numerical research are separate tracks; current dashboard assessments are illustrative.',
     stack: 'React · TypeScript · MapLibre · SQLite / Drizzle · Python research', role: 'Ongoing research & application development',
     features: ['Developing saved incident inputs, immutable revision snapshots, and assessment job history.', 'Adding version checks, retry handling, export provenance, and verified local backup/recovery workflows.', 'Building checked research handoffs, comparison reports, and explicit reinspection of archived records.'],
@@ -92,7 +84,26 @@ function openProject(key) {
   const p = projects[key];
   if (!p) return;
   previousFocus = document.activeElement;
-  dialogContent.innerHTML = `<p class="eyebrow muted">${p.number} / ${p.category}</p><h2 id="dialog-title">${p.name}<span class="blue">.</span></h2><p class="dialog-lead">${p.lead}</p><p class="dialog-description">${p.description}</p><div class="dialog-facts"><div><span>BUILT WITH</span><p>${p.stack}</p></div><div><span>MY ROLE</span><p>${p.role}</p></div></div><h3 class="dialog-section-title">My contribution</h3><ul class="dialog-features">${p.features.map(f => `<li>${f}</li>`).join('')}</ul>${p.evidence ? `<div class="dialog-evidence"><span class="eyebrow muted">EXPLORE THE WORK</span>${p.evidence.map(e => `<a class="text-link" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.label} ↗</a>`).join('')}</div>` : ''}<div class="dialog-actions">${p.live ? `<a class="button button-dark" href="${p.live}" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>` : ''}<a class="${p.live ? 'text-link' : 'button button-dark'}" href="${p.repo}" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a></div><p class="dialog-note">${p.note}</p>`;
+  dialogContent.innerHTML = `
+    <p class="eyebrow muted">${p.category}</p>
+    <h2 id="dialog-title">${p.name}<span class="blue">.</span></h2>
+    <p class="dialog-description">${p.description}</p>
+    <div class="dialog-facts">
+      <div><span>Built with</span><p>${p.stack}</p></div>
+      <div><span>My role</span><p>${p.role}</p></div>
+    </div>
+    <h3 class="dialog-section-title">My contribution</h3>
+    <ul class="dialog-features">${p.features.map(feature => `<li>${feature}</li>`).join('')}</ul>
+    ${p.evidence ? `
+      <div class="dialog-evidence">
+        <span class="eyebrow muted">Project references</span>
+        ${p.evidence.map(e => `<a class="text-link" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.label} ↗</a>`).join('')}
+      </div>` : ''}
+    <div class="dialog-actions">
+      ${p.live ? `<a class="button button-dark" href="${p.live}" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>` : ''}
+      <a class="${p.live ? 'text-link' : 'button button-dark'}" href="${p.repo}" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a>
+    </div>
+    ${p.note ? `<p class="dialog-note">${p.note}</p>` : ''}`;
   dialog.showModal();
 }
 document.querySelectorAll('[data-project]').forEach(button => button.addEventListener('click', () => openProject(button.dataset.project)));
@@ -279,9 +290,9 @@ if (copyEmailButton && contactEmail && copyStatus && navigator.clipboard?.writeT
     cardHeight = Math.ceil(Math.max(...cards.map(card => card.getBoundingClientRect().height)));
     const availableStepGap = (innerHeight - cardHeight - headerClearance - bottomClearance) / layers;
     stepGap = Math.min(preferredStepGap, Math.max(minimumStepGap, availableStepGap));
-    // Tight viewports use smaller tabs so all six cards can still join the stack.
-    // Exceptionally tall cards begin above the viewport so their lower actions remain reachable.
-    stickyTop = Math.min(headerClearance, innerHeight - cardHeight - layers * stepGap - bottomClearance);
+    // Keep tall cards in normal flow so the header cannot cover their content.
+    if (availableStepGap < minimumStepGap) return;
+    stickyTop = headerClearance;
     stack.style.setProperty('--stack-step', `${stepGap}px`);
     stack.style.setProperty('--stack-runway', `${stepGap * layers}px`);
     stack.style.setProperty('--stack-top', `${stickyTop}px`);
@@ -309,7 +320,7 @@ if (copyEmailButton && contactEmail && copyStatus && navigator.clipboard?.writeT
     });
     if (covered || target.top < headerClearance || target.bottom > innerHeight - 16) {
       window.scrollTo({top: normalTops[index] - stickyTop - index * stepGap, behavior: 'instant'});
-      // A tall phone card may pin above the header; reveal the focused control too.
+      // Reveal a focused control when the card's normal position still covers it.
       const focused = event.target.getBoundingClientRect();
       if (focused.top < headerClearance) {
         window.scrollTo({top: scrollY + focused.top - headerClearance, behavior: 'instant'});
