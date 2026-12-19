@@ -9,10 +9,12 @@ html { scroll-behavior: auto; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  body {
+    --intro-fill-time: 1900ms;
+    --intro-exit-delay: calc(var(--intro-fill-time) + 240ms);
+    --intro-exit-time: 720ms;
+  }
   .wordmark-intro:not([hidden]) {
-    --intro-fill-time: 1400ms;
-    --intro-exit-delay: 1520ms;
-    --intro-exit-time: 620ms;
     position: fixed;
     inset: 0;
     z-index: 100;
@@ -21,13 +23,13 @@ html { scroll-behavior: auto; }
     overflow: hidden;
     pointer-events: none;
     background: #f7f5ed;
-    animation: wordmark-intro-dissolve var(--intro-exit-time) var(--intro-exit-delay) ease-in both;
+    animation: wordmark-intro-dissolve var(--intro-exit-time) var(--intro-exit-delay) ease-in-out both;
   }
   .wordmark-intro-lockup {
     display: grid;
     justify-items: end;
     gap: 8px;
-    animation: wordmark-intro-zoom var(--intro-exit-time) var(--intro-exit-delay) cubic-bezier(.45,0,.75,.5) both;
+    animation: wordmark-intro-zoom var(--intro-exit-time) var(--intro-exit-delay) ease-in-out both;
   }
   .wordmark-intro-name {
     position: relative;
@@ -63,10 +65,10 @@ html { scroll-behavior: auto; }
   }
   body:focus-within .wordmark-intro { opacity: 0 !important; }
   .wordmark-intro:not([hidden]) ~ main .hero-refresh h1 {
-    animation: wordmark-hero-rise 540ms 1650ms cubic-bezier(.2,.75,.25,1) both;
+    animation: wordmark-hero-rise 540ms calc(var(--intro-exit-delay) + 150ms) cubic-bezier(.2,.75,.25,1) both;
   }
   .wordmark-intro:not([hidden]) ~ main .hero-refresh .hero-art {
-    animation: wordmark-art-settle 540ms 1720ms ease-out both;
+    animation: wordmark-art-settle 540ms calc(var(--intro-exit-delay) + 220ms) ease-out both;
   }
 }
 @media (prefers-reduced-motion: reduce) {
